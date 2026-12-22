@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sua Cor de 2027</title>
+<meta name="claude:search" content="Página de vendas em português do guia Sua Cor de 2027. A pessoa escolhe dia e mês de nascimento e um objetivo, vê seu número de 2027 e segue para a compra. Visual de varal colorido em noite de réveillon na praia.">
+<meta name="description" content="Descubra a cor que combina com a sua data de nascimento para a virada de 2027.">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#063f44;--deep:#042b30;--pink:#ff5c93;--sand:#fff6e6;--ink:#0b2326}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:#fff;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4.5vw,40px)}h3{font-size:21px}
+p{margin:0 0 14px;max-width:62ch}
+.w{max-width:1120px;margin:auto;padding:clamp(32px,6vw,68px) max(5vw,16px)}
+.hero .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px;align-items:center;padding-top:28px}
+svg{display:block;width:100%;height:auto;border-radius:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:0;border-radius:14px;background:var(--pink);color:#22000d;font:800 18px Gabarito,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:#ff80ab}:focus-visible{outline:3px solid #ffd43b;outline-offset:3px}
+.sand{background:var(--sand);color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:560px}
+form>.full{grid-column:1/-1}
+label{font-weight:600;display:block}
+select{width:100%;min-height:50px;margin-top:6px;padding:0 12px;font:16px Figtree,sans-serif;color:var(--ink);background:#fff;border:2px solid #7d9a9c;border-radius:12px}
+.res{margin-top:28px;padding:26px;background:var(--sea);color:#fff;border-radius:20px;max-width:760px}
+.num{font:800 84px/1 Gabarito,sans-serif;color:#ffd43b}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 36px;margin-top:26px}
+.list p{margin:0}
+.price{font:800 clamp(56px,10vw,88px)/1 Gabarito,sans-serif;margin:6px 0 16px}
+.offer{background:var(--pink);color:#22000d}.offer .btn{background:#22000d;color:#fff}
+details{border-top:1px solid #ffffff44;padding:14px 0;max-width:760px}summary{cursor:pointer;font-weight:600;min-height:32px}details p{margin:8px 0 0}
+footer{background:var(--deep);font-size:14px}.aviso{color:#ffd43b}
+</style></head><body>
+<header class="hero"><div class="w">
+<div><h1>Vai passar a virada com a cor errada de novo?</h1>
+<p>Todo ano é igual: branco no corpo, sete ondinhas e a roupa escolhida na pressa. Em 2027, descubra a cor que combina com a sua data de nascimento e com o que você quer viver.</p>
+<a class="btn" href="#quiz">Descobrir meu número de 2027</a>
+<p style="margin-top:16px" id="falta">A virada é em 31 de dezembro.</p></div>
+<svg viewBox="0 0 560 480" role="img" aria-label="Varal com roupas coloridas na praia, com fogos no céu">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#042b30"/><stop offset="1" stop-color="#0f6f73"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h560v480H0z"/><g id="fogos" fill="none" stroke-width="4" stroke-linecap="round"></g>
+<path fill="#0a565b" d="M0 330 70 262q38-40 74 6l40 44 52-26 60 44z"/><path fill="#0b8b8f" d="M0 326h560v80H0z"/>
+<path stroke="#9be7e4" stroke-width="4" stroke-linecap="round" d="M60 350h90M230 368h120M410 346h80M130 388h60"/>
+<path fill="#ffe3b0" d="M0 402q140-26 280 0t280-6v84H0z"/><path fill="#f2c987" d="M0 440q160-22 300 0t260-8v48H0z"/>
+<path stroke="#6b4526" stroke-width="11" stroke-linecap="round" d="M34 150v300M526 150v300"/><path fill="none" stroke="#fff" stroke-width="3" d="M34 164q246 56 492 0"/>
+<path fill="#ffd43b" d="M76 172h50l-6 44 28 104H54l28-104z"/><path fill="#e0ae12" d="M110 216l38 104h-34z"/>
+<path fill="#ff4d4d" d="M172 188l28-4q12 14 24 2l28 4 20 38-24 12-6-12v82h-60v-82l-6 12-24-12z"/><path fill="#c92a35" d="M222 228h20v82h-20z"/>
+<path fill="#fff" d="M290 194h76l10 92h-34l-14-44-14 44h-34z"/><path fill="#cfe3e4" d="M328 242l14 44h34l-6-60z"/>
+<path fill="#ff7eb0" d="M388 190h60l-4 26-22 22h-8l-22-22z"/>
+<path fill="#37b96b" d="M462 180h42l-4 34 20 88h-76l22-88z"/><path fill="#21874a" d="M490 214l30 88h-28z"/>
+<g fill="#8a5a33"><path d="M84 166h7v18h-7zM112 169h7v18h-7zM192 180h7v16h-7zM226 182h7v16h-7zM300 185h7v18h-7zM350 184h7v18h-7zM398 181h7v18h-7zM432 177h7v18h-7zM470 171h7v18h-7zM492 167h7v18h-7z"/></g></svg>
+</div></header>
+<section class="sand" id="quiz"><div class="w"><h2>Comece pelo seu número</h2>
+<p>É grátis e leva segundos. Seu dia e mês não saem deste aparelho.</p>
+<form id="f"><label>Dia em que nasceu<select id="dia" required></select></label><label>Mês em que nasceu<select id="mes" required></select></label>
+<label class="full">O que mais quer em 2027<select id="obj"><option>Amor</option><option>Paixão</option><option>Dinheiro</option><option>Saúde</option><option>Paz</option></select></label>
+<button class="btn full">Ver meu número</button></form>
+<div class="res" id="res" hidden aria-live="polite"><div class="num" id="n"></div><h3 id="t"></h3><p id="d"></p><p><b>Falta a parte principal:</b> a cor ligada a esse número, a cor da roupa íntima para o seu objetivo e como combinar as duas.</p><a class="btn buy" href="#oferta">Quero minha cor por R$ 14,90</a></div>
+</div></section>
+<section><div class="w"><h2>O que você recebe</h2><div class="list">
+<div><h3>Sua cor principal</h3><p>A cor ligada ao seu número de 2027 e o que ela simboliza.</p></div>
+<div><h3>A cor da roupa íntima</h3><p>Escolhida pela tradição para o seu objetivo do ano.</p></div>
+<div><h3>Três combinações prontas</h3><p>Com peças básicas, para usar o que já está no armário.</p></div>
+<div><h3>O que deixar de fora</h3><p>Os tons que brigam com a sua cor na virada.</p></div>
+<div><h3>Bônus: frase da meia-noite</h3><p>Uma intenção curta para dizer na contagem regressiva.</p></div>
+</div></div></section>
+<section class="offer" id="oferta"><div class="w"><h2>Tudo na sua mão antes da meia-noite</h2><div class="price">R$ 14,90</div>
+<p>Pagamento único, menos que um drink na festa. Acesso online pelo celular e 7 dias para pedir o dinheiro de volta.</p>
+<a class="btn buy" href="#oferta">Quero descobrir minha cor</a><p id="semlink" role="status" style="margin-top:14px"></p></div></section>
+<section><div class="w"><h2>Antes de comprar</h2>
+<details open><summary>Como recebo?</summary><p>O link de acesso chega por e-mail depois que o pagamento é confirmado.</p></details>
+<details><summary>Como a cor é escolhida?</summary><p>Somamos seu dia, seu mês e 2027 até chegar a um número de 1 a 9, como na numerologia popular. Cada número tem uma cor associada.</p></details>
+<details><summary>Isso garante que meu ano vai ser bom?</summary><p>Não. É um conteúdo de tradição e entretenimento, para entrar no ano com intenção e com o look decidido.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias depois da compra.</p></details></div></section>
+<footer><div class="w" style="padding-block:28px"><p>Conteúdo de tradição e entretenimento. Não garante resultados.</p><p id="vend"></p></div></footer>
+<script>{
+// ===== PREENCHA AQUI ANTES DE PUBLICAR =====
+const CONFIG={checkout:'',vendedor:'',documento:'',email:'',pixelMeta:''};
+// ===========================================
+const $=i=>document.getElementById(i);
+const M='janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro'.split(',');
+$('dia').innerHTML='<option value="">Dia</option>'+Array.from({length:31},(_,i)=>`<option>${i+1}</option>`).join('');
+$('mes').innerHTML='<option value="">Mês</option>'+M.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
+const T=[0,['Ano de começar','Um ano ligado a iniciativa e decisões próprias.'],['Ano de unir','Um ano ligado a parceria, escuta e paciência.'],['Ano de aparecer','Um ano ligado a expressão, amigos e alegria.'],['Ano de construir','Um ano ligado a base, rotina e organização.'],['Ano de mudar','Um ano ligado a movimento, viagem e liberdade.'],['Ano de cuidar','Um ano ligado a casa, família e afeto.'],['Ano de olhar para dentro','Um ano ligado a estudo, pausa e intuição.'],['Ano de realizar','Um ano ligado a trabalho, metas e resultado.'],['Ano de encerrar','Um ano ligado a despedidas, limpeza e generosidade.']];
+const red=n=>{while(n>9)n=[...String(n)].reduce((a,b)=>a+ +b,0);return n};
+const show=()=>{const n=red(+$('dia').value+ +$('mes').value+2027);$('n').textContent=n;$('t').textContent=T[n][0];$('d').textContent=T[n][1];$('res').hidden=false};
+$('f').onsubmit=e=>{e.preventDefault();const d=+$('dia').value,m=+$('mes').value;$('dia').setCustomValidity('');
+ if(d>new Date(2024,m,0).getDate()){$('dia').setCustomValidity('Esse mês não tem esse dia.');$('dia').reportValidity();return}
+ show();$('res').scrollIntoView({block:'nearest'})};
+$('f').onchange=()=>$('dia').setCustomValidity('');
+const h=new Date(),dias=Math.round((new Date(2026,11,31)-new Date(h.getFullYear(),h.getMonth(),h.getDate()))/864e5);
+$('falta').textContent=dias>1?`Faltam ${dias} dias para a virada.`:dias===1?'A virada é amanhã.':dias===0?'A virada é hoje.':'2027 já começou.';
+document.querySelectorAll('.buy').forEach(b=>{if(CONFIG.checkout)b.href=CONFIG.checkout;b.addEventListener('click',()=>{if(!CONFIG.checkout)$('semlink').textContent='Prévia: o link de pagamento ainda não foi configurado.';else if(window.fbq)fbq('track','InitiateCheckout',{value:14.9,currency:'BRL'})})});
+const v=[CONFIG.vendedor,CONFIG.documento,CONFIG.email].filter(Boolean);$('vend').textContent=v.length===3?v.join(' | '):'Prévia: faltam nome, CPF ou CNPJ e e-mail do vendedor.';if(v.length<3)$('vend').className='aviso';
+if(CONFIG.pixelMeta){const q=window.fbq=function(){q.callMethod?q.callMethod(...arguments):q.queue.push(arguments)};q.push=q;q.loaded=true;q.version='2.0';q.queue=[];const s=document.createElement('script');s.async=true;s.src='https://connect.facebook.net/en_US/fbevents.js';document.head.append(s);fbq('init',CONFIG.pixelMeta);fbq('track','PageView')}
+$('fogos').innerHTML=[[130,80,54,'#ff7eb0'],[300,62,42,'#ffd43b'],[446,86,58,'#fff']].map(([x,y,r,c])=>Array.from({length:12},(_,i)=>{const a=i*Math.PI/6,p=k=>`${x+Math.cos(a)*r*k} ${y+Math.sin(a)*r*k}`;return`<path stroke="${c}" d="M${p(.4)}L${p(1)}"/>`}).join('')).join('');
+const hot=window.claude?.hot;hot?.snapshot(()=>({d:$('dia').value,m:$('mes').value,o:$('obj').value,r:!$('res').hidden}));
+hot?.ready?.(s=>{if(s?.d||s?.m){$('dia').value=s.d;$('mes').value=s.m;$('obj').value=s.o;if(s.r)show()}});
+}</script></body></html>
